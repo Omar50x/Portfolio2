@@ -1,0 +1,18 @@
+# --- Create React App (react-scripts 5) compatibility settings for pnpm ---
+
+# react-scripts resolves its ESLint plugins relative to its own folder, which
+# pnpm's strict symlinking hides. Hoist eslint packages so they are found.
+publicHoistPattern:
+  - '*eslint*'
+
+# @typescript-eslint v5 (via eslint-config-react-app) only works with
+# TypeScript < 5.2. pnpm auto-installs the optional `typescript` peer, and the
+# latest (v7) makes eslint-plugin-jest throw while loading, which surfaces as
+# 'Environment key "jest/globals" is unknown'. Pin a compatible version.
+overrides:
+  typescript: 4.9.5
+
+allowBuilds:
+  core-js: true
+  core-js-pure: true
+  swiper: true

@@ -7,9 +7,9 @@ import {IoLogoYoutube} from 'react-icons/io'
 const Footer = () => {
   return (
     <footer>
-      <a href="#" className="footer__logo">Omar Zekri</a>
+      <a href="#header" className="footer__logo">Omar Zekri</a>
       <ul className="permalinks">
-        <li><a href="#">Home</a></li>
+        <li><a href="#header">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Expeirience</a></li>
         {/* <li><a href="#services">Services</a></li> */}
@@ -18,9 +18,9 @@ const Footer = () => {
         <li><a href="#contact">Contact</a></li>
       </ul>
       <div className="footer__socials">
-        <a href="https://www.facebook.com/omar.zakri.56/" target="blank"><FaFacebookF/></a>
-        <a href="https://www.instagram.com/zekri530/?hl=fr" target="blank"><FiInstagram/></a>
-        <a href="https://www.youtube.com/channel/UCovJM23WgKRdG-LwZl3Ukdw" target="blank"><IoLogoYoutube/></a>
+        <a href="https://www.facebook.com/omar.zakri.56/" target="_blank" rel="noreferrer"><FaFacebookF/></a>
+        <a href="https://www.instagram.com/zekri530/?hl=fr" target="_blank" rel="noreferrer"><FiInstagram/></a>
+        <a href="https://www.youtube.com/channel/UCovJM23WgKRdG-LwZl3Ukdw" target="_blank" rel="noreferrer"><IoLogoYoutube/></a>
       </div>
       <div className="footer__copyright">
         <small>&copy; AmrWorld. 2022</small>
