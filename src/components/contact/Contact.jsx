@@ -5,9 +5,17 @@ import {RiMessengerLine} from 'react-icons/ri'
 import {BsWhatsapp} from 'react-icons/bs'
 import { useRef } from 'react'
 import emailjs from 'emailjs-com'
+import { useTranslation } from 'react-i18next'
+
+const options = [
+  { key: 'email', Icon: MdOutlineMail, value: 'omarzekri217@gmail.com', href: 'mailto:omarzekri217@gmail.com' },
+  { key: 'messenger', Icon: RiMessengerLine, value: 'OmarZekri', href: 'https://www.facebook.com/omar.zakri.56/' },
+  { key: 'whatsapp', Icon: BsWhatsapp, value: '+212 0643076263', href: 'https://wa.me/+2120643076263' },
+]
 
 const Contact = () => {
   const form = useRef();
+  const { t } = useTranslation()
 
   const sendEmail = (e) => {
     e.preventDefault();
@@ -16,38 +24,30 @@ const Contact = () => {
 
     e.target.reset();
   };
-  
+
   return (
     <section id='contact'>
-      <h5>Get In Touch</h5>
-      <h2>Contact Me</h2>
+      <h5>{t('contact.subtitle')}</h5>
+      <h2>{t('contact.title')}</h2>
       <div className="container contact__container">
         <div className="contact__options">
-          <article className="contact__option">
-            <MdOutlineMail className='contact__option-icon' />
-            <h4>Email</h4>
-            <h5>omarzekri217@gmail.com</h5>
-            <a href="mailto:omarzekri217@gmail.com" target="blank">Send a message</a>
-          </article>
-          <article className="contact__option">
-            <RiMessengerLine className='contact__option-icon' />
-            <h4>Messenger</h4>
-            <h5>OmarZekri</h5>
-            <a href="https://www.facebook.com/omar.zakri.56/" target="blank">Send a message</a>
-          </article>
-          <article className="contact__option">
-            <BsWhatsapp className='contact__option-icon' />
-            <h4>WhatsApp</h4>
-            <h5>+212 0643076263</h5>
-            <a href="https://wa.me/+2120643076263" target="blank">Send a message</a>
-          </article>
+          {
+            options.map(({ key, Icon, value, href }) => (
+              <article className="contact__option" key={key}>
+                <Icon className='contact__option-icon' />
+                <h4>{t(`contact.options.${key}`)}</h4>
+                <h5>{value}</h5>
+                <a href={href} target="_blank" rel="noreferrer">{t('contact.send')}</a>
+              </article>
+            ))
+          }
         </div>
         {/* End Of Contact Options */}
         <form ref={form} onSubmit={sendEmail}>
-          <input type="text" name='name' placeholder='Your Full Name' required />
-          <input type="email" name='email' placeholder='Your Full Email' required />
-          <textarea name="message" rows="7" placeholder='Your Message' required></textarea>
-          <button type='submit' className='btn btn-primary'>Send Message</button>
+          <input type="text" name='name' placeholder={t('contact.form.name')} required />
+          <input type="email" name='email' placeholder={t('contact.form.email')} required />
+          <textarea name="message" rows="7" placeholder={t('contact.form.message')} required></textarea>
+          <button type='submit' className='btn btn-primary'>{t('contact.form.submit')}</button>
         </form>
       </div>
     </section>

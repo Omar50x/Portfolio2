@@ -31,3 +31,23 @@ nav a.active {
     background: var(--color-primary);
     color: var(--color-bg);
 }
+nav .nav__lang {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: var(--color-light);
+    padding: 0.9rem 0.6rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    transition: color 300ms ease;
+}
+
+nav .nav__lang:hover,
+nav .nav__lang:focus-visible {
+    color: var(--color-white);
+}

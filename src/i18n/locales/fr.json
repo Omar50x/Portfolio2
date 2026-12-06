@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Omar Zekri | D\u00e9veloppeur Fullstack",
+    "description": "Portfolio d\u2019Omar Zekri, d\u00e9veloppeur fullstack sp\u00e9cialis\u00e9 en React, Next.js, Laravel et WordPress."
+  },
+  "language": {
+    "en": "anglais",
+    "fr": "fran\u00e7ais",
+    "switchTo": "Passer en {{language}}"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "\u00c0 propos",
+    "skills": "Comp\u00e9tences",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "header": {
+    "greeting": "Bonjour, je suis",
+    "role": "D\u00e9veloppeur Fullstack",
+    "downloadCv": "T\u00e9l\u00e9charger le CV",
+    "cvFile": "Omar-Zekri-Developpeur-Web-Full-Stack.pdf",
+    "cvFileName": "Omar-Zekri-Developpeur-Web-Full-Stack.pdf",
+    "letsTalk": "Discutons",
+    "scrollDown": "Faire d\u00e9filer",
+    "photoAlt": "Omar Zekri",
+    "socials": {
+      "linkedin": "Profil LinkedIn",
+      "github": "Profil GitHub",
+      "youtube": "Cha\u00eene YouTube"
+    }
+  },
+  "about": {
+    "subtitle": "Pour mieux me conna\u00eetre",
+    "title": "\u00c0 propos de moi",
+    "photoAlt": "Omar Zekri",
+    "cards": {
+      "experience": { "title": "Exp\u00e9rience", "detail": "Plus de 3 ans d\u2019activit\u00e9" },
+      "clients": { "title": "Clients", "detail": "Plus de 15 dans le monde" },
+      "projects": { "title": "Projets", "detail": "Plus de 14 r\u00e9alis\u00e9s" }
+    },
+    "bio": "Tout ce qui est nouveau et passionnant dans le d\u00e9veloppement web m\u2019int\u00e9resse, et j\u2019ai toujours envie de faire preuve de cr\u00e9ativit\u00e9 avec les technologies avanc\u00e9es. Je cherche \u00e0 collaborer pour rendre le web plus r\u00e9el que le monde r\u00e9el.",
+    "cta": "Discutons"
+  },
+  "experience": {
+    "subtitle": "Ce que je ma\u00eetrise",
+    "title": "Mes comp\u00e9tences",
+    "groups": {
+      "frontend": "D\u00e9veloppement Frontend",
+      "backend": "D\u00e9veloppement Backend",
+      "databases": "Bases de donn\u00e9es",
+      "tools": "Outils & DevOps"
+    },
+    "levels": {
+      "experienced": "Exp\u00e9riment\u00e9",
+      "intermediate": "Interm\u00e9diaire"
+    }
+  },
+  "portfolio": {
+    "subtitle": "Projets auxquels j\u2019ai particip\u00e9",
+    "title": "Portfolio",
+    "recentWork": "Mes travaux r\u00e9cents",
+    "video": "Vid\u00e9o",
+    "demo": "D\u00e9mo en ligne",
+    "participated": {
+      "1": "Site WordPress professionnel pour un cabinet saoudien d\u2019\u00e9tudes de faisabilit\u00e9, ax\u00e9 sur la performance, le SEO et l\u2019exp\u00e9rience utilisateur.",
+      "2": "Application web de pr\u00e9paration \u00e0 l\u2019IELTS : full-stack (Laravel, Next.js) avec corrections par IA et suivi de la progression.",
+      "3": "Site WordPress moderne pour une entreprise de solutions digitales, centr\u00e9 sur la performance, le design responsive et l\u2019exp\u00e9rience utilisateur.",
+      "4": "Plateforme full-stack Laravel et Next.js : analyse des commandes e-commerce, d\u00e9tection de fraude et int\u00e9gration Google Sheets.",
+      "5": "Site e-commerce WordPress pour une marque textile, optimisant la pr\u00e9sentation des produits, la performance et l\u2019exp\u00e9rience utilisateur.",
+      "6": "Site WordPress professionnel pour une chambre de commerce, ax\u00e9 sur l\u2019ergonomie, la performance et l\u2019engagement des membres.",
+      "7": "Solution e-commerce React/Next.js et Laravel (Salla, Zid) : mise \u00e0 jour automatique des prix, abonnements et gestion des acc\u00e8s.",
+      "8": "Site de livraison permettant au client de suivre son colis \u00e9tape par \u00e9tape.",
+      "9": "Site de livraison permettant au client de suivre son colis \u00e9tape par \u00e9tape."
+    },
+    "myWork": {
+      "2": "Site d\u2019annonces professionnel permettant \u00e0 l\u2019utilisateur de demander un produit ou d\u2019en publier une annonce.",
+      "3": "Tableau de bord professionnel pour la gestion d\u2019une \u00e9cole et de toutes les relations entre ses diff\u00e9rents acteurs.",
+      "4": "Site e-commerce professionnel permettant de commander des produits avec paiement en ligne.",
+      "5": "Site portfolio professionnel pour pr\u00e9senter vos meilleurs travaux, avec un formulaire de contact.",
+      "6": "Site portfolio professionnel multipage pour mettre en valeur vos meilleurs travaux, avec la possibilit\u00e9 de vous contacter."
+    }
+  },
+  "contact": {
+    "subtitle": "Entrons en contact",
+    "title": "Me contacter",
+    "options": {
+      "email": "E-mail",
+      "messenger": "Messenger",
+      "whatsapp": "WhatsApp"
+    },
+    "send": "Envoyer un message",
+    "form": {
+      "name": "Votre nom complet",
+      "email": "Votre adresse e-mail",
+      "message": "Votre message",
+      "submit": "Envoyer le message"
+    }
+  },
+  "footer": {
+    "links": {
+      "home": "Accueil",
+      "about": "\u00c0 propos",
+      "experience": "Exp\u00e9rience",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    },
+    "socials": {
+      "facebook": "Profil Facebook",
+      "instagram": "Profil Instagram",
+      "youtube": "Cha\u00eene YouTube"
+    },
+    "copyright": "\u00a9 AmrWorld. 2022"
+  }
+}

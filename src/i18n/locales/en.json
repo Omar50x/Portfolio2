@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Omar Zekri | Fullstack Developer",
+    "description": "Portfolio of Omar Zekri, fullstack developer specialising in React, Next.js, Laravel and WordPress."
+  },
+  "language": {
+    "en": "English",
+    "fr": "French",
+    "switchTo": "Switch to {{language}}"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "header": {
+    "greeting": "Hello I'm",
+    "role": "Fullstack Developer",
+    "downloadCv": "Download CV",
+    "cvFile": "Omar-Zekri-Full-Stack-Web-Developer.pdf",
+    "cvFileName": "Omar-Zekri-Full-Stack-Web-Developer.pdf",
+    "letsTalk": "Let's Talk",
+    "scrollDown": "Scroll Down",
+    "photoAlt": "Omar Zekri",
+    "socials": {
+      "linkedin": "LinkedIn profile",
+      "github": "GitHub profile",
+      "youtube": "YouTube channel"
+    }
+  },
+  "about": {
+    "subtitle": "Get To Know",
+    "title": "About Me",
+    "photoAlt": "Omar Zekri",
+    "cards": {
+      "experience": { "title": "Experience", "detail": "3+ Years Working" },
+      "clients": { "title": "Clients", "detail": "15+ Worldwide" },
+      "projects": { "title": "Projects", "detail": "14+ Completed" }
+    },
+    "bio": "I\u2019m interested in everything new and amazing in web development, and always excited to get creative with advanced technologies. I\u2019m looking to collaborate on making the web a more real world than the real world.",
+    "cta": "Let's Talk"
+  },
+  "experience": {
+    "subtitle": "What Skills I Have",
+    "title": "My Skills",
+    "groups": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "databases": "Databases",
+      "tools": "Tools & DevOps"
+    },
+    "levels": {
+      "experienced": "Experienced",
+      "intermediate": "Intermediate"
+    }
+  },
+  "portfolio": {
+    "subtitle": "Works I have participated in",
+    "title": "Portfolio",
+    "recentWork": "My Recent Work",
+    "video": "Video",
+    "demo": "Live Demo",
+    "participated": {
+      "1": "Professional WordPress website for a Saudi feasibility study consultancy, emphasizing performance, SEO, and user experience.",
+      "2": "IELTS prep web app: full-stack (Laravel, Next.js) with AI corrections, progress tracking.",
+      "3": "Modern WordPress website for a digital solutions company, focusing on performance, responsive design, and user experience.",
+      "4": "Full-stack Laravel and Next.js platform, e-commerce order analysis, fraud detection, Google Sheets integration.",
+      "5": "WordPress e-commerce website for a textile brand, optimizing product presentation, performance, and user experience.",
+      "6": "Professional WordPress website for a business chamber, focusing on usability, performance, and member engagement.",
+      "7": "E-commerce solution React/Next.js, Laravel, Salla, Zid, auto price updates, subscriptions, access control.",
+      "8": "A delivery site where the customer can track their package step by step.",
+      "9": "A delivery site where the customer can track their package step by step."
+    },
+    "myWork": {
+      "2": "A professional advertising website, where the user can request a product or advertise a product.",
+      "3": "A professional dashboard for managing a school and all relationships within it among its components.",
+      "4": "A professional e-commerce website, where the user can request products with the option of paying online.",
+      "5": "A professional portfolio website to display your top work, with the capability to contact you.",
+      "6": "A multi-page professional portfolio website to showcase your best work, with the ability to communicate with you."
+    }
+  },
+  "contact": {
+    "subtitle": "Get In Touch",
+    "title": "Contact Me",
+    "options": {
+      "email": "Email",
+      "messenger": "Messenger",
+      "whatsapp": "WhatsApp"
+    },
+    "send": "Send a message",
+    "form": {
+      "name": "Your Full Name",
+      "email": "Your Full Email",
+      "message": "Your Message",
+      "submit": "Send Message"
+    }
+  },
+  "footer": {
+    "links": {
+      "home": "Home",
+      "about": "About",
+      "experience": "Experience",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    },
+    "socials": {
+      "facebook": "Facebook profile",
+      "instagram": "Instagram profile",
+      "youtube": "YouTube channel"
+    },
+    "copyright": "\u00a9 AmrWorld. 2022"
+  }
+}
