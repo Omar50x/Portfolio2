@@ -1,6 +1,10 @@
 # Portfolio — Omar Zekri
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/b4a13659-2736-4a88-986a-441ef0f68d0a/deploy-status)](https://app.netlify.com/projects/omar-zekri-portfolio/deploys)
+
 Single-page portfolio built with Create React App 5, available in **English and French**.
+Live at [omar-zekri-portfolio.netlify.app](https://omar-zekri-portfolio.netlify.app) —
+append `?lang=fr` for the French version.
 
 ## Getting started
 
